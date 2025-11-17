@@ -1,0 +1,36 @@
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import Welcome from './pages/Welcome';
+import StudentLogin from './pages/StudentLogin';
+import { StaffLogin } from './pages/StaffLogin';
+import { AdminLogin } from './pages/AdminLogin';
+
+
+function App() {
+  return (
+    <Router>
+      <Routes>
+        {/* Home/Welcome Page */}
+        <Route path="/" element={<Welcome />} />
+        
+        {/* Login Pages */}
+        <Route path="/student-login" element={<StudentLogin />} />
+        <Route path="/staff-login" element={<StaffLogin />} />
+        <Route path="/admin-login" element={<AdminLogin />} />
+        
+        {/* Placeholder routes for dashboards (you'll create these later) */}
+        <Route path="/student/Dashboard" element={<div>Student Dashboard - Coming Soon @slimey</div>} />
+        <Route path="/staff/dashboard" element={<div>Staff Dashboard - Coming Soon @slimey</div>} />
+        <Route path="/admin/dashboard" element={<div>Admin Dashboard - Coming Soon @slimey</div>} />
+        
+        {/* Placeholder for forgot password */}
+        <Route path="/forgot-password" element={<div>Forgot Password - Coming Soon</div>} />
+        
+        {/* Catch all - redirect to home */}
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </Router>
+  );
+}
+
+export default App;
