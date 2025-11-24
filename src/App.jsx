@@ -4,6 +4,7 @@ import Welcome from './pages/Welcome';
 import StudentLogin from './pages/StudentLogin';
 import { StaffLogin } from './pages/StaffLogin';
 import { AdminLogin } from './pages/AdminLogin';
+import StudentDashboard from './pages/student/StudentDashboard';
 
 
 function App() {
@@ -19,7 +20,7 @@ function App() {
         <Route path="/admin-login" element={<AdminLogin />} />
         
         {/* Placeholder routes for dashboards (you'll create these later) */}
-        <Route path="/student/Dashboard" element={<div>Student Dashboard - Coming Soon @slimey</div>} />
+        <Route path="/student/dashboard" element={<StudentDashboard/>} />
         <Route path="/staff/dashboard" element={<div>Staff Dashboard - Coming Soon @slimey</div>} />
         <Route path="/admin/dashboard" element={<div>Admin Dashboard - Coming Soon @slimey</div>} />
         

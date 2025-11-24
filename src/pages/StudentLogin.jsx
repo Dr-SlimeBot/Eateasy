@@ -35,7 +35,7 @@ export default function StudentLogin() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-orange-50 flex items-center justify-center p-4 sm:p-6 lg:p-8">
-      <div className="w-full max-w-md mx-auto">
+      <div className="w-full max-w-lg mx-auto">
         
         {/* Logo and Header */}
         <div className="text-center mb-6 sm:mb-8 animate-fade-in">
